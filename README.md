@@ -1,2 +1,1 @@
-# python-practice
-learning python and becoming promax
+print("hello this is rohitha")
